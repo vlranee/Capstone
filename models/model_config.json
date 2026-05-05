@@ -1,0 +1,19 @@
+{
+  "threshold": 0.5,
+  "model_path": "smishing_model_best.keras",
+  "model_name": "TextCNN",
+  "teks_col": "teks_bersih",
+  "fitur_numerik": [
+    "text_length",
+    "word_count",
+    "exclamation_count",
+    "has_url",
+    "has_phone",
+    "has_code",
+    "uppercase_ratio"
+  ],
+  "max_len": 512,
+  "vocab_size": 20000,
+  "best_epoch": 3,
+  "best_val_f1": 0.9746
+}
